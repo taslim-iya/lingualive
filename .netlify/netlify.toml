@@ -1,0 +1,28 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/Users/corgi12/.eragon-taslim_ahmed/taslim_ahmed_workspace/projects/lingualive/dist"
+publishOrigin = "ui"
+commandOrigin = "ui"
+base = "/Users/corgi12/.eragon-taslim_ahmed/taslim_ahmed_workspace/projects/lingualive"
+command = "npm run build"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
